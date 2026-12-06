@@ -93,7 +93,7 @@ Projekt in IntelliJ öffnen
 Main.java ausführen
 ---
 ## 👤 Autor
-Name: Vitalijs Smancers (Vitaliy Smancer)
+Name: Vitali Smancer (Vitalijs Smancers)
 
 Projekt: Benutzerverwaltung – Java Konsolenanwendung
 
