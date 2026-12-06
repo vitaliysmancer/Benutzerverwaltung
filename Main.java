@@ -3,15 +3,15 @@ public class Main {
     public static void main(String[] args) {
 
         boolean registriert = Benutzer.register(
-                "vitalijs",
+                "vitali",
                 "geheim",
-                "Vitalijs",
-                "Smancers"
+                "Vitali",
+                "Smancer"
         );
 
         System.out.println("Registrierung erfolgreich: " + registriert);
 
-        Benutzer user = Benutzer.login("vitalijs", "geheim");
+        Benutzer user = Benutzer.login("vitali", "geheim");
 
         if (user != null) {
             System.out.println("Login erfolgreich!");
